@@ -1,19 +1,24 @@
-# Andebol Stats PRO 2.0
+# Andebol Stats PRO 3.0
 
-Aplicação de estatísticas de andebol ao vivo, pensada para treinadores. Funciona no browser, em português (Portugal), e guarda os dados localmente.
+Aplicação de estatísticas de andebol ao vivo para treinadores. Funciona no browser, em português (Portugal), guarda os dados localmente e pode ser instalada como PWA.
 
 ## Versão online
 
-A aplicação está disponível no GitHub Pages:
-
 **https://xonimou001.github.io/AndebolStatspro/**
 
-## Utilização offline (ficheiro único)
+## Os 8 pilares do treinador
 
-O ficheiro `index.html` é autónomo: inclui HTML, CSS e JavaScript. Não precisa de servidor nem de instalação.
+1. **Registo 1 toque** — Modo Banco sem scroll, para fechar o lance em 1 ou 2 toques.
+2. **Minutos jogados e substituições** — controlo do 7 em campo e tempo de jogo por atleta.
+3. **Mapa de remates, guarda-redes e dossiê de adversários** — zonas da baliza, tendências de GR e scouting acumulado.
+4. **Exclusões de 2 min, cartões e descontos de tempo** — relação numérica, limites de timeout e alertas de jogo.
+5. **Vídeo sincronizado** — YouTube ou ficheiro local, com salto para cada lance.
+6. **Relatórios de treinador** — Intervalo 30s, pós-jogo, Anexo IV e leitura de formação.
+7. **PWA offline, proteção de dados e fusão** — `sw.js`, `manifest.webmanifest`, backup e junção de JSON de outro dispositivo.
+8. **Exportação profissional** — PDF A4 com mapas e Excel `.xlsx`.
 
-1. Descarregue `index.html` deste repositório.
-2. Abra o ficheiro no browser (duplo clique ou **Ficheiro → Abrir**).
-3. Utilize a aplicação sem ligação à internet. Os dados ficam no armazenamento local do browser.
+## Utilização offline
 
-Pode copiar o mesmo ficheiro para um telemóvel, tablet ou computador e abri-lo quando estiver no pavilhão, mesmo sem rede.
+Abre o site no pavilhão e, se o browser o permitir, instala a aplicação. Também podes descarregar `index.html` e abri-lo diretamente: o ficheiro é autónomo e os dados ficam no armazenamento local do browser.
+
+Os ficheiros PWA (`manifest.webmanifest`, `sw.js`, `icon-192.png`, `icon-512.png`) permitem instalação e cache offline quando a app é servida por HTTP/HTTPS.
